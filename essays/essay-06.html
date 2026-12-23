@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<link rel="canonical" href="https://launchpad.globe-ent.com/essays/essay-06.html">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>集客は記事、稼ぎは申込フォーム。固定費ほぼゼロで月5.4万円の申込受付型 | Launchpad 開発日誌</title>
+<meta name="description" content="集客は記事、稼ぎは申込フォーム。固定費ほぼゼロで月5.4万円の申込受付型——実際に売買された事業の仕組みを読み解く連載「事業の型を読む」の記事です。運営：globe Entertainment">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23FFCF3F'/%3E%3Cpath d='M10 54h14V40h14V26h16' stroke='%231a1a1a' stroke-width='7' stroke-linejoin='round' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
+<meta property="og:title" content="集客は記事、稼ぎは申込フォーム。固定費ほぼゼロで月5.4万円の申込受付型">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://launchpad.globe-ent.com/essays/essay-06.html">
+<meta property="og:image" content="https://launchpad.globe-ent.com/ogp.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://launchpad.globe-ent.com/ogp.png">
+<meta name="color-scheme" content="light">
+<style>
+  :root{ color-scheme:light; --yellow:#FFCF3F; --pink:#FF90E7; --ink:#1a1a1a; --paper:#FFFDF5; --line:rgba(26,26,26,.14); --shadow:0 1px 3px rgba(26,26,26,.05),0 10px 28px rgba(26,26,26,.05); }
+  *{ box-sizing:border-box; }
+  ::selection{ background:var(--yellow); }
+  body{ margin:0; background:var(--paper); color:var(--ink); font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif; font-size:16px; line-height:1.9; letter-spacing:.01em; -webkit-font-smoothing:antialiased; }
+  .band{ background:var(--yellow); border-bottom:1px solid var(--line); }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+  header.site{ padding:28px 0 24px; }
+  .logo{ display:flex; align-items:center; gap:12px; }
+  .logo a{ display:flex; align-items:center; gap:12px; color:inherit; text-decoration:none; }
+  .logo .name{ font-size:24px; font-weight:800; letter-spacing:.02em; line-height:1.1; }
+  .logo .sub{ font-size:13px; font-weight:700; letter-spacing:.08em; }
+  article{ background:#fff; border:1px solid var(--line); border-radius:16px; box-shadow:var(--shadow); padding:32px; margin:28px 0 32px; }
+  article .date{ font-size:13px; font-weight:700; font-variant-numeric:tabular-nums; letter-spacing:.06em; }
+  article .date::before{ content:""; display:inline-block; width:8px; height:8px; border-radius:2px; background:var(--pink); margin-right:8px; }
+  article .series{ font-size:13px; font-weight:700; letter-spacing:.06em; margin-top:2px; }
+  article h1{ font-size:26px; font-weight:800; line-height:1.5; letter-spacing:.02em; margin:10px 0 18px; }
+  article h2{ font-size:19px; font-weight:800; line-height:1.5; letter-spacing:.02em; border-left:6px solid var(--yellow); padding-left:12px; margin:36px 0 12px; }
+  article p{ margin:10px 0; }
+  article ul{ margin:10px 0; padding-left:1.4em; }
+  article li{ margin:4px 0; }
+  .sister{ font-size:14px; border-top:1px solid var(--line); margin-top:32px; padding-top:16px; }
+  footer{ border-top:1px solid var(--line); margin-top:48px; padding:16px 0 32px; font-size:14px; }
+  footer a{ color:inherit; }
+  @media (max-width:560px){ article{ padding:24px 20px; } article h1{ font-size:23px; } }
+</style>
+</head>
+<body>
+<div class="band">
+  <div class="wrap">
+    <header class="site">
+      <div class="logo">
+        <a href="../index.html">
+          <svg width="40" height="40" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#1a1a1a"/><path d="M10 54h14V40h14V26h16" stroke="#FFCF3F" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" fill="none"/></svg>
+          <span><span class="name">Launchpad</span><br><span class="sub">開発日誌</span></span>
+        </a>
+      </div>
+    </header>
+  </div>
+</div>
+
+<div class="wrap">
+  <article>
+    <div class="date">2026-12-15</div>
+    <div class="series">事業の型を読む #6</div>
+    <h1>集客は記事、稼ぎは申込フォーム。固定費ほぼゼロで月5.4万円の申込受付型</h1>
+<p>記事を書いて集客するメディアは、広告の単価に売上が左右されます。実際に売買されたある事業は、記事の先に「申込フォーム」を置くことで、その弱さを外していました。</p>
+<p>生活の手続きの方法や比較を解説する記事を数百本規模で持ち、集客は自然検索のみ。月次の売上は約5.4万円で、営業利益も約5.4万円でした。運営コストはサーバー代程度で、ほぼ売上がそのまま利益になる形です。</p>
+<p>金額は大きくありません。ただし、固定費がほぼゼロで、1人で回り、広告費もかかっていない。この「小さくても残る」形が、この型の読みどころです。</p>
+<p>この連載では、実際に売買された事業の仕組みを読み解きながら、始める人の立場の違いごと「型」を紹介していきます。第6回は「申込受付型 Web サービス型」です。</p>
+<h2>仕組みを、ふだんの言葉で</h2>
+<p>申込受付型 Web サービス型はひと言でいえば「手続きの解説記事で集め、サイト内の申込フォームで受け付け、関連する事業者の契約につなげて成果報酬を得る仕事」です。</p>
+<p>読者は「手続きのやり方が分からない」という具体的な困りごとを持って検索から来ます。記事がその答えになり、申し込みたい人を受け付ける窓口がフォームです。実証された形では、申込1件あたりの対応は約30分でした。</p>
+<p>型を4つに分けると、こうなります。</p>
+<ul>
+<li>何を：生活手続きの解説コンテンツと、申込を受け付ける窓口</li>
+<li>誰に：手続きの方法を探して検索している人</li>
+<li>どう集客するか：自然検索のみ（SNS・メルマガ・広告は未着手だった）</li>
+<li>どう稼ぐか：申込を事業者につなぎ、契約が成立したときの成果報酬</li>
+</ul>
+<h2>この型の特徴を3つ</h2>
+<p>1つ目は、記事が「読まれるため」ではなく「申し込まれるため」に書かれていることです。手続きの方法を探す検索は、やることが決まっている人の検索です。読み物として面白いかではなく、手続きの答えとして正確かで価値が決まります。</p>
+<p>2つ目は、固定費の低さです。実証された形の運営コストはサーバー代程度で、月5.4万円の売上がほぼそのまま利益でした。売上が小さい月でも赤字になりにくいのは、始めたばかりの事業にとって大きな性質です。</p>
+<p>3つ目は、伸ばす場所がはっきりしていることです。実証された形は、SNS・メルマガ・広告をまだ使っていませんでした。申込1件あたり約30分の対応も、案内の自動化で短くできる余地として残されています。「何が未着手か」が見えるのは、型として読みやすい点です。</p>
+<h2>ゼロからの正直な話</h2>
+<p>この型の山は2つあります。</p>
+<p>1つ目は、提携先の開拓です。申込をつなぐ先の事業者がいなければ、フォームはただの置き物になります。記事を書く前に、つなぎ先の分野と条件を確かめる順序が要ります。</p>
+<p>2つ目は、分野によって資格の要・不要が分かれることです。ここは当方で法令を確認しました（専門家の意見ではなく、条文ベースの確認です）。引越し見積もりのような生活サービスの取次ぎは、分野を選べば資格なしで成立する範囲があります。一方で、職業紹介には有料職業紹介事業の許可、保険の申込受付には保険募集人の登録、法律や行政の手続きの取扱いには弁護士法や行政書士法の線引きが関わり、分野を問わず効く実務の山は個人情報の扱いで、申込者の情報を事業者へ渡すには同意の取り方が前提になります。</p>
+<p>そして金額の正直な話として、月5.4万円は小さい数字です。数百本の記事が積み上がった後の数字でもあります。「固定費ほぼゼロで残る形」と「大きくはなっていない現実」を、両方そのまま見るのがこの型の読み方です。</p>
+<h2>私たちの連載との違いは「受け口」です</h2>
+<p>この連載も、手続きではなく「事業の型」の解説メディアです。実証された形との差は、記事の先に受け口があるかどうか。実証された形には申込フォームという受け口があり、私たちの連載の先にあるのは、これから作るサービスの診断です。</p>
+<p>解説で終わるメディアと、受け口まで持つメディアでは、記事の書き方も、積み上げる順序も変わります。この連載で型を先に読むのは、その差を自分たちの設計に確かめるためでもあります。なお、私たち自身の受け口はまだ検証の途中で、実績として言える数字はまだありません。</p>
+<h2>この連載について</h2>
+<p>Launchpad は「考える前に始められる。」を掲げて、起業のアイデアがない人の最初の一歩に AI COO が伴走するサービスです（開発中）。</p>
+<p>その準備として、実在する事業の型を集めた「モデルライブラリ」を作っており、この連載はその型を1つずつ読みものとして紹介していきます。</p>
+<p>「この通りやれば稼げる」という話ではありません。型を知ることが、自分の最初の一歩を選ぶ材料になる、という話です。</p>
+<p>次回も、モデルライブラリから1つの型を取り上げます。開発日誌は launchpad.globe-ent.com で更新しています。</p>
+<p>運営：globe Entertainment</p>
+    <p class="sister">この記事は、はてなブログでも公開しています（<a href="https://launchpad-globe.hatenablog.com/entry/2026/12/15/084217">はてな版</a>）。</p>
+  </article>
+  <footer>
+    <p><a href="../index.html">Launchpad 開発日誌トップへ</a>　運営：globe Entertainment</p>
+  </footer>
+</div>
+</body>
+</html>
